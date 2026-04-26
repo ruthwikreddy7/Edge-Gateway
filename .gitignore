@@ -1,0 +1,43 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.code-workspace
+.project
+.classpath
+.settings/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+*.jar
+*.war
+*.class
+
+# Maven Wrapper (downloaded locally)
+.mvn/wrapper/maven-wrapper.jar
+
+# Load test results
+load-tests/results/
+
+# Docker volumes
+prometheus-data/
+grafana-data/
+
+# Environment
+.env
+.env.local
